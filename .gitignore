@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.spec
+build/
+dist/
+*.log
+*.db
+*.sqlite3
+.DS_Store
+Thumbs.db
+*.xlsx
+*.docx
+
+# keep source and config files
+!app.py
+!requirements*.txt
+!README.md
